@@ -1,3 +1,5 @@
 Welcome to the regex-applicative wiki!
 
-[[Examples]]
+* [[Examples]]
+* [[Exptest]]
+
